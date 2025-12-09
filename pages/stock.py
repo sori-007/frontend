@@ -81,7 +81,7 @@ st.markdown(
 st.markdown("## 📈 Live Stock Data")
 
 # Input box for stock ticker
-ticker = st.text_input("Enter Stock Ticker (e.g., AAPL, TSLA, MSFT)", value="AAPL")
+ticker = st.text_input("Enter Stock Ticker (e.g., AAPL, TSLA)", value="")
 
 if ticker:
     try:
